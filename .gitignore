@@ -1,0 +1,9 @@
+# build
+osu.AppImage
+osu-extracted
+osu-root
+osu-*-linux.deb
+
+# IDE files
+.vscode/
+.idea/

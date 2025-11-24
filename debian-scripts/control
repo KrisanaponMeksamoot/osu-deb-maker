@@ -1,0 +1,10 @@
+Package: osulazer
+Version: %OSU_VERSION%
+Architecture: amd64
+Priority: optional
+Section: games
+Maintainer: Krisanapon Meksamoot <kriskrisanapon@gmail.com>
+Original-Maintainer: ppy <contact@ppy.sh>
+Depends: libc6
+Homepage: https://github.com/ppy/osu
+Description: A free-to-win rhythm game. Rhythm is just a *click* away!

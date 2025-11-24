@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mime-info xmlns="http://www.freedesktop.org/standards/shared-mime-info">
+
+  <mime-type type="application/x-osu-beatmap-archive">
+    <comment>osu! Beatmap Archive</comment>
+    <glob pattern="*.osz"/>
+  </mime-type>
+
+  <mime-type type="application/x-osu-skin-archive">
+    <comment>osu! Skin Archive</comment>
+    <glob pattern="*.osk"/>
+  </mime-type>
+
+  <mime-type type="application/x-osu-beatmap">
+    <comment>osu! Beatmap File</comment>
+    <glob pattern="*.osu"/>
+  </mime-type>
+
+  <mime-type type="application/x-osu-storyboard">
+    <comment>osu! Storyboard File</comment>
+    <glob pattern="*.osb"/>
+  </mime-type>
+
+  <mime-type type="application/x-osu-replay">
+    <comment>osu! Replay File</comment>
+    <glob pattern="*.osr"/>
+  </mime-type>
+
+  <mime-type type="x-scheme-handler/osu">
+    <comment>osu! URI Scheme</comment>
+  </mime-type>
+
+</mime-info>

@@ -1,0 +1,11 @@
+#!/bin/sh
+set -e
+
+case "$1" in
+    purge|remove)
+        update-mime-database /usr/share/mime
+        update-desktop-database /usr/local/share/applications
+        ;;
+esac
+
+exit 0
